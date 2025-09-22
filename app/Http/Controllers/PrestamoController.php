@@ -12,15 +12,8 @@ class PrestamoController extends Controller
      */
     public function index()
     {
-        //
-    }
-
-    /**
-     * Show the form for creating a new resource.
-     */
-    public function create()
-    {
-        //
+        // Le pedimos al Modelo Prestamo que nos devuelva todos los registros.
+        return Prestamo::all();
     }
 
     /**
@@ -28,7 +21,7 @@ class PrestamoController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        // Aquí iría el código para CREAR un nuevo préstamo.
     }
 
     /**
@@ -36,15 +29,7 @@ class PrestamoController extends Controller
      */
     public function show(Prestamo $prestamo)
     {
-        //
-    }
-
-    /**
-     * Show the form for editing the specified resource.
-     */
-    public function edit(Prestamo $prestamo)
-    {
-        //
+        // Aquí iría el código para MOSTRAR un solo préstamo.
     }
 
     /**
@@ -52,7 +37,7 @@ class PrestamoController extends Controller
      */
     public function update(Request $request, Prestamo $prestamo)
     {
-        //
+        // Aquí iría el código para ACTUALIZAR un préstamo existente.
     }
 
     /**
@@ -60,6 +45,6 @@ class PrestamoController extends Controller
      */
     public function destroy(Prestamo $prestamo)
     {
-        //
+        // Aquí iría el código para ELIMINAR un préstamo.
     }
 }
